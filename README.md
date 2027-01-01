@@ -12,6 +12,23 @@ Keywords: prompt linting · prompt quality · prompt engineering · LLM prompt r
 
 ---
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **sf-smartprompt** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** none declared â€” this repo stands alone at the base of its chain.
+
+**Dependent repos that build on it (downstream):** none declared yet.
+
+```mermaid
+flowchart TD
+  sf_smartprompt([sf-smartprompt]):::self
+  fam([SmartTasks / IAIso family]) -.composes with.- sf_smartprompt
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## 🔎 Symptoms you may be seeing
 
 - You got **bad output and realized the prompt was the problem**, after paying for the run.
